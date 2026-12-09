@@ -252,3 +252,87 @@ h2 { font-size: clamp(38px, 4.3vw, 54px); margin-bottom: 0; }
     object-fit: contain;
     display: block;
 }
+/* Real project screenshot previews */
+.project-screenshot-link { background: #e9eee6; }
+.project-screenshot-link img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s ease; }
+.project-screenshot-link:hover img { transform: scale(1.025); }
+.project-screenshot-link .visual-caption { background: rgba(246,247,242,.9); padding: 7px 10px; border-radius: 3px; }
+
+
+/* FYP ACCURACY HIGHLIGHT */
+
+.project-accuracy {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 22px 0;
+  padding: 16px 18px;
+  background: #edf1eb;
+  border-left: 3px solid #6f8975;
+  border-radius: 4px;
+}
+
+.project-accuracy strong {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  font-weight: 600;
+  color: #425e4b;
+  line-height: 1;
+}
+
+.project-accuracy span {
+  font-size: 12px;
+  color: #626b62;
+  line-height: 1.5;
+}
+
+
+/* MODEL PERFORMANCE */
+
+.performance-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin: 30px 0 20px;
+}
+
+.performance-card {
+  padding: 24px 20px;
+  background: #edf1eb;
+  border-radius: 6px;
+}
+
+.performance-card p {
+  font-size: 12px;
+  color: #687268;
+  margin-bottom: 12px;
+}
+
+.performance-card h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 34px;
+  color: #425e4b;
+  margin-bottom: 8px;
+}
+
+.performance-card span {
+  font-size: 11px;
+  color: #7a8179;
+}
+
+.performance-note {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #777d75;
+  margin: 15px 0 35px;
+}
+
+@media (max-width: 700px) {
+  .performance-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .performance-card h2 {
+    font-size: 27px;
+  }
+}

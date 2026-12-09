@@ -1,0 +1,335 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>EduShield | Aqilah Zafirah</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="case-study.css">
+</head>
+
+<body>
+
+<header class="site-header">
+  <nav class="nav container">
+    <a class="brand" href="index.html">az<span>.</span></a>
+    <a class="back-link" href="index.html#projects">
+      ← Back to projects
+    </a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- INTRODUCTION -->
+  <section class="case-hero container">
+
+    <p class="eyebrow">FINAL YEAR PROJECT · 01</p>
+
+    <h1>EduShield.<br><em>Smarter exam monitoring.</em></h1>
+
+    <p class="case-lead">
+      A Suspicious Activity Detection System for Online
+      Examination Monitoring using Computer Vision Techniques.
+      The system analyses uploaded examination videos and
+      live webcam streams to identify suspicious student
+      behaviours and provide monitoring results for review.
+    </p>
+
+    <div class="case-tags">
+      <span>Python</span>
+      <span>Django</span>
+      <span>OpenCV</span>
+      <span>MediaPipe</span>
+      <span>YOLOv8</span>
+      <span>Random Forest</span>
+      <span>SQLite</span>
+    </div>
+
+    <div class="case-actions">
+      <a class="button button-dark"
+         href="https://github.com/aqilahrusman/suspicious_activity_detection.git"
+         target="_blank"
+         rel="noopener">
+        View source code ↗
+      </a>
+    </div>
+
+  </section>
+
+
+  <!-- MAIN RESULT -->
+  <section class="container">
+
+    <div class="case-section-heading">
+      <p class="eyebrow">MODEL PERFORMANCE</p>
+      <h2>Evaluated <em>results.</em></h2>
+      <p>
+        Performance evaluation of the Random Forest
+        classification model and YOLOv8 phone detector.
+      </p>
+    </div>
+
+    <div class="performance-grid">
+
+      <div class="performance-card">
+        <p>Random Forest Accuracy</p>
+        <h2>97.99%</h2>
+        <span>Behaviour classification</span>
+      </div>
+
+      <div class="performance-card">
+        <p>Precision</p>
+        <h2>97.59%</h2>
+        <span>Random Forest</span>
+      </div>
+
+      <div class="performance-card">
+        <p>Recall</p>
+        <h2>97.64%</h2>
+        <span>Random Forest</span>
+      </div>
+
+      <div class="performance-card">
+        <p>F1-Score</p>
+        <h2>97.61%</h2>
+        <span>Random Forest</span>
+      </div>
+
+    </div>
+
+    <p class="performance-note">
+      Random Forest results were obtained using an 80:20
+      stratified random train-test split consisting of
+      7,573 training records and 1,894 testing records.
+      The model classified Normal, Looking Away and Talking.
+    </p>
+
+    <h3>YOLOv8 Phone Detection</h3>
+
+    <div class="performance-grid">
+
+      <div class="performance-card">
+        <p>Precision</p>
+        <h2>79.71%</h2>
+      </div>
+
+      <div class="performance-card">
+        <p>Recall</p>
+        <h2>83.00%</h2>
+      </div>
+
+      <div class="performance-card">
+        <p>mAP@50</p>
+        <h2>84.94%</h2>
+      </div>
+
+      <div class="performance-card">
+        <p>mAP@50–95</p>
+        <h2>28.04%</h2>
+      </div>
+
+    </div>
+
+    <p class="performance-note">
+      YOLOv8 phone detection was evaluated separately
+      using a subject-independent test set of 200 images.
+      These values represent object detection performance,
+      not Random Forest classification accuracy.
+    </p>
+
+  </section>
+
+
+  <!-- SCREENSHOTS -->
+  <section class="case-gallery container">
+
+    <div class="case-section-heading">
+      <p class="eyebrow">APPLICATION PREVIEW</p>
+      <h2>Inside <em>EduShield.</em></h2>
+      <p>
+        Key interfaces developed for examination monitoring
+        and suspicious activity analysis.
+      </p>
+    </div>
+
+    <figure class="screen-feature">
+      <img
+        src="assets/screenshots/edushield/dashboard.jpg"
+        alt="EduShield dashboard">
+      <figcaption>
+        01 — Dashboard: Overview of examination monitoring
+        activities and system information.
+      </figcaption>
+    </figure>
+
+    <div class="screen-grid">
+
+      <figure>
+        <img
+          src="assets/screenshots/edushield/upload-video.jpg"
+          alt="EduShield upload examination video">
+        <figcaption>
+          02 — Upload Video: Upload and analyse recorded
+          examination videos.
+        </figcaption>
+      </figure>
+
+      <figure>
+        <img
+          src="assets/screenshots/edushield/live-monitoring.jpg"
+          alt="EduShield live monitoring">
+        <figcaption>
+          03 — Live Monitoring: Analyse student behaviour
+          through a webcam stream.
+        </figcaption>
+      </figure>
+
+      <figure>
+        <img
+          src="assets/screenshots/edushield/detection-results.jpg"
+          alt="EduShield detection results">
+        <figcaption>
+          04 — Detection Results: Review predicted behaviours
+          and detected suspicious activities.
+        </figcaption>
+      </figure>
+
+      <figure>
+        <img
+          src="assets/screenshots/edushield/monitoring-report.jpg"
+          alt="EduShield monitoring report">
+        <figcaption>
+          05 — Monitoring Report: Review recorded activities,
+          timestamps and visual evidence.
+        </figcaption>
+      </figure>
+
+    </div>
+
+  </section>
+
+
+  <!-- PROJECT DETAILS -->
+  <section class="case-details container">
+
+    <div class="detail-block">
+      <p class="eyebrow">01 / OVERVIEW</p>
+      <h2>About the <em>project.</em></h2>
+
+      <p>
+        EduShield was developed to support online examination
+        monitoring by combining computer vision and machine
+        learning techniques. It processes examination videos
+        and live webcam streams to identify behaviours that
+        may require further review by lecturers or invigilators.
+      </p>
+    </div>
+
+
+    <div class="detail-block">
+      <p class="eyebrow">02 / DETECTION CAPABILITIES</p>
+      <h2>Behaviour <em>analysis.</em></h2>
+
+      <ul>
+        <li>Normal</li>
+        <li>Looking Away</li>
+        <li>Using Phone</li>
+        <li>Talking</li>
+        <li>Multiple People</li>
+      </ul>
+
+      <p>
+        Random Forest classifies Normal, Looking Away and
+        Talking. YOLOv8 handles mobile phone detection and
+        person counting, which contribute to the integrated
+        five-category monitoring output.
+      </p>
+    </div>
+
+
+    <div class="detail-block">
+      <p class="eyebrow">03 / TECHNOLOGY</p>
+      <h2>Tools & <em>technologies.</em></h2>
+
+      <ul>
+        <li>Python and Django — web application development</li>
+        <li>OpenCV — video processing and image analysis</li>
+        <li>MediaPipe — facial and hand landmark extraction</li>
+        <li>YOLOv8 — phone and person detection</li>
+        <li>Random Forest — behaviour classification</li>
+        <li>SQLite — database management</li>
+      </ul>
+    </div>
+
+
+    <div class="detail-block">
+      <p class="eyebrow">04 / MODEL DEVELOPMENT</p>
+      <h2>Random Forest <em>configuration.</em></h2>
+
+      <ul>
+        <li>9,467 behavioural feature records</li>
+        <li>11 input features</li>
+        <li>3 classification categories</li>
+        <li>200 decision trees</li>
+        <li>80:20 stratified train-test split</li>
+        <li>Balanced class weights</li>
+      </ul>
+    </div>
+
+
+    <div class="detail-block">
+      <p class="eyebrow">05 / TESTING</p>
+      <h2>System <em>evaluation.</em></h2>
+
+      <p>
+        Functional testing, behaviour classification testing
+        and model performance evaluation were conducted.
+        The system was tested using uploaded examination
+        videos from the MSU Online Exam Proctoring dataset
+        and live webcam streams.
+      </p>
+    </div>
+
+
+    <div class="detail-block">
+      <p class="eyebrow">06 / PROJECT LINKS</p>
+      <h2>Explore the <em>code.</em></h2>
+
+      <a class="text-link"
+         href="https://github.com/aqilahrusman/suspicious_activity_detection.git"
+         target="_blank"
+         rel="noopener">
+        Open GitHub repository ↗
+      </a>
+    </div>
+
+  </section>
+
+</main>
+
+<footer class="case-footer">
+  <div class="container">
+    <a class="text-link" href="index.html#projects">
+      ← Return to projects
+    </a>
+    <p>© <span id="year"></span> Aqilah Zafirah</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
+
+</body>
+</html>
