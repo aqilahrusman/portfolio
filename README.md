@@ -1,27 +1,21 @@
-# Aqilah Zafirah — Portfolio starter
+# Aqilah Zafirah — Portfolio
+A personal portfolio showcasing my projects, technical skills and experience in web development and system development.
 
-## Preview
-Open `index.html` in a browser. The Google Fonts import needs an internet connection; the page has system-font fallbacks.
+## Overview
+This portfolio brings together the projects I have worked on throughout my studies, including web-based systems and my final year project.
 
-## Files
-- `index.html` — page structure and editable portfolio content
-- `style.css` — sage/cream editorial design and responsive layout
-- `script.js` — mobile navigation, scroll reveal and placeholder-link notice
-- `assets/` — put your resume, project screenshots and certificate images here
+## Project Structure
+- index.html — Main portfolio page
+- style.css — Website styling and responsive layout
+- script.js — Navigation and interactive elements
+- assets/ — Project screenshots and other resources
+- case-study.css — Styling for project detail pages
 
-## Replace these placeholders before publishing
-1. Put your PDF resume at `assets/resume.pdf` (or update the link in `index.html`).
-2. Update Project 04 with its real title, overview, features, methods and technologies.
-3. Add screenshots for each system. The current project artwork is CSS mockup artwork, not screenshots of your actual applications.
-4. Replace `href="#"` for Live demo, Source code, Power BI and GitHub with real URLs when ready.
-5. Add your certificate images and actual certificate names/providers/dates.
-6. Add your GitHub profile URL.
+## Featured Projects
+The portfolio includes the following projects:
+Employee Leave Management System
+Driving License Registration System
+Car Rental Management System
+EduShield — Suspicious Activity Detection System
 
-## Add a project screenshot
-The current visual panels are CSS-made placeholders. To use a real screenshot, you can replace the contents of a project's `.project-visual` anchor with:
-`<img src="assets/your-screenshot.png" alt="Screenshot of your project">`
-Then add this CSS:
-`.project-visual img { width: 100%; height: 100%; object-fit: cover; }`
-
-## Publish
-You can host this static site using GitHub Pages, Netlify or another static hosting provider. No backend is required for this portfolio.
+Each project has its own page with an overview, key features, technologies used and screenshots.
